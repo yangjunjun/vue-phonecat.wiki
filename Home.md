@@ -1,5 +1,5 @@
 本教程暂时分为10个步骤，使用 `git checkout -f step-n` 来检出每个步骤的代码，n 是步骤的编号，步骤大致分为：
-
+0.  `git checkout -f step-0`  - Bootstrapping
 1.  `git checkout -f step-1`  - Static Template
 2.  `git checkout -f step-2`  - Vue Templates
 3.  `git checkout -f step-3`  - Filtering Repeaters
