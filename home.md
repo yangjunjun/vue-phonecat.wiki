@@ -11,3 +11,4 @@
 8.  `git checkout -f step-8`  - More Templating
 9.  `git checkout -f step-9`  - Filters
 10. `git checkout -f step-10` - Event Handlers
+10. `git checkout -f step-11` - Applying Animations
